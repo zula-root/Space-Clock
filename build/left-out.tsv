@@ -1,0 +1,11 @@
+# Launches the Space Clock never shows, and why. One line each: the launch's tag in the log, then the reason.
+# Decided by Zula on 2026-11-27: flights where the crew died are left out.
+1967-037	Soyuz 1: the cosmonaut died on landing
+1971-053	Soyuz 11: the crew died on the way back
+2003-003	STS-107, Columbia: the crew died on the way back
+# Decided by Zula on 2026-11-27: launches from North Korea and Iran are left out.
+2016-009	North Korea: Kwangmyongsong-4, 2016
+2012-072	North Korea: Kwangmyongsong-3/F2, 2012
+2015-006	Iran: Fajr, 2015
+2011-025	Iran: Rasad  ?, 2011
+2009-004	Iran: Omid/Safir-2, 2009

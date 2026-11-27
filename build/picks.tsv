@@ -1,0 +1,45 @@
+# Crew lines chosen by hand for minutes that have no launch to orbit. One line each:
+# minute (Houston time)	how the chosen line begins (enough to find it in voices.tsv)	how good it is	checked against the scanned page?
+# A line beginning with "=" was typed by hand from the scanned page, because the machine reading of it was not
+# clean enough to be picked up: = speaker | mission | day | page | the words
+# "strong" lines stand on their own; "fair" ones are worth having only where the minute is otherwise empty.
+# Nothing here is in the clock until Zula has read it and said yes.
+01:25	Okay. Thank you, boss.	strong
+02:34	We want those Saints and Oilers	strong	checked
+02:57	And, Houston, Tranquility. Have you had enough TV	strong
+05:22	= Alan Bean | Apollo 12 | 21 November 1969 | 838 | Pete and I are finally getting our first look at the Moon. Just kind of skylarking.	strong	checked
+06:24	Do we have any what?	fair	checked
+07:04	Okay. It doesn't look like we're going to be able	fair
+07:22	Good morning, Houston. Apollo 11.	strong
+07:23	I'm right in the middle of my orange juice.	strong
+08:24	Houston. Apollo 11. The earthshine coming through	strong
+09:35	The Earth is really getting bigger up here	strong
+09:49	I hope you get your turn, and soon.	strong
+10:01	Cecil B. deAldrin is standing by	strong
+10:25	Think we need to do a little more all-weather testing.	strong	checked
+11:04	And a crew status report from Columbia.	strong
+11:34	Roger. You must have stayed up all night	strong
+11:54	Yes. Is there a Navy term for that?	fair
+12:19	Hey, Pete. Hey, Conrad.	strong	checked
+12:55	A very quiet ride, just a little bit	fair
+13:11	My compliments to the chef, that salad salmon	strong
+14:24	We're trying to calculate how much	strong
+15:24	There's a good picture of Boot Hill.	fair
+15:28	Yes. And it looks like we're just about to get the Sun	strong
+15:40	You sure you don't mean June?	fair
+15:51	Can you see that?	fair
+16:15	My compliments to the chef. The food is outstanding.	strong
+16:19	Okay. I have this star loud and clear now	fair
+16:31	Charlie, can you see Mike's two eyeballs	strong
+16:36	I'll bet you a cup of coffee on it.	strong
+16:47	I can just barely see the handrail	strong
+17:24	How far out are we, Charlie?	strong
+17:25	Pretty far and pretty slow.	strong
+17:51	Okay. Nice to hear your voice.	strong
+18:19	I think that we'll be ready to start EVA PREP	fair
+19:28	If you'll excuse me a minute	strong
+21:54	You got a good picture, huh?	strong
+22:10	Are you getting a TV picture now, Houston?	strong
+22:54	Yes. Lift up your right foot	fair
+23:26	You want to pick an area, Neil?	fair
+23:30	The top of that next little ridge there.	strong

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- A time under a stroke of highlighter, on the night sky of the page: the minute Apollo 11 lifted off. -->
+  <rect width="512" height="512" fill="#0c1020"/>
+  <rect x="76" y="176" width="360" height="160" rx="20" fill="#9fbcff"/>
+  <text x="256" y="302" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="136" fill="#0b1226">9:32</text>
+</svg>

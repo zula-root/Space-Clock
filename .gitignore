@@ -1,0 +1,5 @@
+.DS_Store
+*.pyc
+data-raw/
+build/voices.tsv
+build/voices-for-empty-minutes.txt

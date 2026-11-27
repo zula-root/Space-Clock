@@ -1,0 +1,69 @@
+# Where each launch site is, in words for a sentence, and which clock it keeps.
+# code	place (as written in a sentence)	country	time zone	how it leaves ("pad", "sea" or blank)
+# The codes and the places come from the GCAT site list (sites.tsv). The spellings and the time
+# zones were chosen by hand and are for Zula to check.
+CC	Cape Canaveral	United States	America/New_York
+SPFL	Cape Canaveral	United States	America/New_York
+KSC	Kennedy Space Center	United States	America/New_York
+V	Vandenberg	United States	America/Los_Angeles
+VS	Vandenberg	United States	America/Los_Angeles
+VSFB	Vandenberg	United States	America/Los_Angeles
+VSFBS	Vandenberg	United States	America/Los_Angeles
+PA	Point Arguello	United States	America/Los_Angeles
+EAFB	Edwards Air Force Base	United States	America/Los_Angeles
+MHV	Mojave	United States	America/Los_Angeles
+WI	Wallops Island	United States	America/New_York
+WIMB	Wallops Island	United States	America/New_York
+MARS	Wallops Island	United States	America/New_York
+STB	Starbase	United States	America/Chicago
+PSCA	Kodiak	United States	America/Anchorage
+KMR	Kwajalein	Marshall Islands	Pacific/Kwajalein
+NIIP-5	Baikonur	Kazakhstan	Asia/Qyzylorda
+GIK-5	Baikonur	Kazakhstan	Asia/Qyzylorda
+NIIP-53	Plesetsk	Russia	Europe/Moscow
+GIK-1	Plesetsk	Russia	Europe/Moscow
+GNIIPV	Plesetsk	Russia	Europe/Moscow
+GTsP-4	Kapustin Yar	Russia	Europe/Volgograd
+GTsMP-4	Kapustin Yar	Russia	Europe/Volgograd
+YAS	Yasny	Russia	Asia/Yekaterinburg
+VOST	Vostochny	Russia	Asia/Yakutsk
+GIK-2	Svobodny	Russia	Asia/Yakutsk
+BLA	the Barents Sea	Russia	Europe/Moscow	sea
+CSG	Kourou	French Guiana	America/Cayenne
+JQ	Jiuquan	China	Asia/Shanghai
+XSC	Xichang	China	Asia/Shanghai
+TYSC	Taiyuan	China	Asia/Shanghai
+WEN	Wenchang	China	Asia/Shanghai
+HCSLS	Hainan	China	Asia/Shanghai
+HHAI	the Yellow Sea	China	Asia/Shanghai	sea
+ECS	the East China Sea	China	Asia/Shanghai	sea
+YJ	the South China Sea	China	Asia/Shanghai	sea
+TNSC	Tanegashima	Japan	Asia/Tokyo
+KASC	Kagoshima	Japan	Asia/Tokyo
+USC	Uchinoura	Japan	Asia/Tokyo
+MAHIA	Mahia	New Zealand	Pacific/Auckland
+SHAR	Sriharikota	India	Asia/Kolkata
+SDSC	Sriharikota	India	Asia/Kolkata
+KLA	the Pacific Ocean	at sea	Pacific/Honolulu	sea
+SMLC	the San Marco platform	Kenya	Africa/Nairobi	sea
+NARO	Naro	South Korea	Asia/Seoul
+JEJU	Jeju	South Korea	Asia/Seoul	sea
+HMG	Hammaguir	Algeria	Africa/Algiers
+PALB	Palmachim	Israel	Asia/Jerusalem
+SEM	Semnan	Iran	Asia/Tehran
+WOO	Woomera	Australia	Australia/Adelaide
+SOHAE	Sohae	North Korea	Asia/Pyongyang
+GANC	Gran Canaria	Spain	Atlantic/Canary
+AND	Andøya	Norway	Europe/Oslo
+# Sites used only by research rockets that did not go to orbit.
+WS	White Sands	United States	America/Denver
+FC	Fort Churchill	Canada	America/Winnipeg
+PF	Poker Flat	United States	America/Anchorage
+KAU	Kauai	United States	Pacific/Honolulu
+ESR	Esrange	Sweden	Europe/Stockholm
+RYO	Ryori	Japan	Asia/Tokyo
+TERLS	Thumba	India	Asia/Kolkata
+CLBI	Natal	Brazil	America/Fortaleza
+SDQ	Salto di Quirra	Italy	Europe/Rome
+ELAR	El Arenosillo	Spain	Europe/Madrid
+SUIST	South Uist	United Kingdom	Europe/London
